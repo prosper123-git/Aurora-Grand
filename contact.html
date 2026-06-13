@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Aurora Grand Hotel for reservations, services, and events." />
+    <title>Aurora Grand Hotel | Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="logo" href="index.html">Aurora Grand</a>
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <div class="container reveal-up">
+          <p class="eyebrow">We’re here to help</p>
+          <h1>Contact Us</h1>
+          <p>Reserve your stay, inquire about dining, or plan a special event at our elegant property.</p>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="grid two-col">
+          <article class="glass-card reveal-left">
+            <h3>Visit us</h3>
+            <p>18 Skyline Avenue<br />Downtown District<br />New York, NY 10001</p>
+            <p><strong>Email:</strong> reservations@auroragrand.com</p>
+            <p><strong>Phone:</strong> +1 (555) 018-2234</p>
+            <div class="map-placeholder">Map placeholder</div>
+          </article>
+          <article class="glass-card reveal-right">
+            <h3>Send a message</h3>
+            <form id="contactForm" class="contact-form" novalidate>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="Your email" required />
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your stay" required></textarea>
+              <button type="submit" class="btn btn-gold">Send Message</button>
+            </form>
+            <p id="formMessage" class="form-note" aria-live="polite"></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>Aurora Grand</h3><p>Luxury stays, refined dining, and timeless hospitality.</p></div>
+        <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="rooms.html">Rooms</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+        <div><h4>Follow</h4><p>Instagram • Facebook • LinkedIn</p></div>
+      </div>
+      <p class="copyright">© 2026 Aurora Grand Hotel. All rights reserved.</p>
+    </footer>
+<script>
+  const menuToggle = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+  </body>
+</html>

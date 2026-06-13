@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Learn about Aurora Grand Hotel’s story, mission, vision, and achievements." />
+    <title>Aurora Grand Hotel | About Us</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="logo" href="index.html">Aurora Grand</a>
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <div class="container reveal-up">
+          <p class="eyebrow">Our story</p>
+          <h1>About Aurora Grand</h1>
+          <p>Built for travelers who appreciate style, calm, and exceptional hospitality.</p>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="grid two-col align-center">
+          <article class="glass-card reveal-left"><h3>Mission</h3><p>To create unforgettable stays defined by luxury, warmth, and thoughtful service.</p></article>
+          <article class="glass-card reveal-right"><h3>Vision</h3><p>To be a signature destination where comfort, design, and memorable experiences inspire every guest.</p></article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading reveal-up"><p class="eyebrow">Leadership</p><h2>Meet the team</h2></div>
+        <div class="card-grid three-col">
+          <article class="card reveal-up"><h3>Isabella Hart</h3><p>General Manager</p></article>
+          <article class="card reveal-up"><h3>Marcus Reed</h3><p>Director of Hospitality</p></article>
+          <article class="card reveal-up"><h3>Leila Khan</h3><p>Wellness &amp; Spa Director</p></article>
+        </div>
+      </section>
+
+      <section class="section section-alt container reveal">
+        <div class="section-heading reveal-up"><p class="eyebrow">Achievements</p><h2>By the numbers</h2></div>
+        <div class="stats-grid">
+          <article class="stat-card reveal-up"><span class="counter" data-target="25000">0</span><p>Guests Served</p></article>
+          <article class="stat-card reveal-up"><span class="counter" data-target="120">0</span><p>Luxury Rooms</p></article>
+          <article class="stat-card reveal-up"><span class="counter" data-target="15">0</span><p>Years of Service</p></article>
+          <article class="stat-card reveal-up"><span class="counter" data-target="48">0</span><p>Awards Won</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>Aurora Grand</h3><p>Luxury stays, refined dining, and timeless hospitality.</p></div>
+        <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="rooms.html">Rooms</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Follow</h4><p>Instagram • Facebook • LinkedIn</p></div>
+      </div>
+      <p class="copyright">© 2026 Aurora Grand Hotel. All rights reserved.</p>
+    </footer>
+<script>
+  const menuToggle = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore Aurora Grand Hotel’s spa, dining, gym, conference, airport transfer, and pool services." />
+    <title>Aurora Grand Hotel | Services</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="logo" href="index.html">Aurora Grand</a>
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <div class="container reveal-up">
+          <p class="eyebrow">Signature experiences</p>
+          <h1>Services & Hospitality</h1>
+          <p>From indulgent spa rituals to executive conferencing, every service is tailored for a seamless stay.</p>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="card-grid three-col">
+          <article class="card service-card reveal-up"><div class="service-icon">💆</div><h3>Spa &amp; Wellness</h3><p>Restore balance with massages, facials, and personalized relaxation treatments.</p></article>
+          <article class="card service-card reveal-up"><div class="service-icon">🍷</div><h3>Fine Dining</h3><p>Enjoy chef-led menus, seasonal ingredients, and intimate dining settings.</p></article>
+          <article class="card service-card reveal-up"><div class="service-icon">🏢</div><h3>Conference Rooms</h3><p>Modern meeting spaces with lighting, AV support, and premium hospitality.</p></article>
+          <article class="card service-card reveal-up"><div class="service-icon">🚐</div><h3>Airport Transfer</h3><p>Private chauffeured pickup and drop-off for a calm, stress-free arrival.</p></article>
+          <article class="card service-card reveal-up"><div class="service-icon">🏋️</div><h3>Gym &amp; Fitness</h3><p>Advanced equipment, stretching zones, and wellness coaching available daily.</p></article>
+          <article class="card service-card reveal-up"><div class="service-icon">🏊</div><h3>Swimming Pool</h3><p>Relax in our rooftop pool with panoramic city views and sun lounges.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3>Aurora Grand</h3><p>Luxury stays, refined dining, and timeless hospitality.</p></div>
+        <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="rooms.html">Rooms</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Follow</h4><p>Instagram • Facebook • LinkedIn</p></div>
+      </div>
+      <p class="copyright">© 2026 Aurora Grand Hotel. All rights reserved.</p>
+    </footer>
+<script>
+  const menuToggle = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+  </body>
+</html>
